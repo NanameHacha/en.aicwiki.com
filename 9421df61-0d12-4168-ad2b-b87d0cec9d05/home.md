@@ -2,7 +2,7 @@
 title: English Wiki
 description: Alice in Cradle Wiki - Written by Alice in Cradle Community Editors
 published: true
-date: '2026-11-27T06:47:49.916Z'
+date: '2026-12-17T17:34:54.003Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-27T06:47:49.916Z'
@@ -13,3 +13,40 @@ dateCreated: '2026-11-27T06:47:49.916Z'
 
 > The english wiki has not yet been completed, you can choose to visit https://w.atwiki.jp/aliceincradle
 {.is-warning}
+
+# Alice in Cradle
+
+> “ <ruby>Pitiful is cute！<rt>かわいそうはかわいい！</rt></ruby>”<p style="text-align: right; font-weight: bold;">——<ruby>**Hinayua**<rt>ひなゆあ</rt></ruby></p>
+
+《<ruby style="color: #b47f4d; font-weight: bold;">Alice<rt>アリス</rt>&nbsp;in<rt>イン</rt>&nbsp;Cradle<rt>クレイドル</rt></ruby>》is a light Ryona-style Metroidvania game developed by <a href="https://twitter.com/hinayua_r18" target="_blank" style="color: #56bcf9;" lang="en"><ruby>Hinayua<rt>ひなゆあ</rt></ruby></a> and <a href="https://twitter.com/HashinoMizuha" target="_blank" style="color: #f6c5cb;" lang="en"><ruby>橋野みずは<rt>Hashino Mizuha</rt></ruby></a>. It is currently in development.
+
+The game periodically releases free demo versions on [ci-en](https://ci-en.dlsite.com/creator/12611), the [official website](https://aliceincradle.com), and the [Chinese official website](https://cn.aliceincradle.com). The latest demo version is currently <code id="aic_zip_verdis_global_windows">Loading</code>.
+
+The official development team produces the Simplified Chinese, Japanese, and English versions of the game. Translations into other languages are submitted by fans and volunteers. Unless otherwise specified, all translated names of characters, events, items, magic, locations, and other terms in this Wiki follow the English version.
+
+For a quick overview of all the content on this Wiki, see the [Quick Reference](/nav).
+
+For basic game controls, see the [Controls Guide](/home/control-guide).
+
+For information about the game save directory, see the [Save Data Guide](/home/saves-guide).
+
+For the complete edit and update history of this Wiki, see the [GitHub Repository](https://github.com/NanameHacha/cn.aicwiki.com).
+
+# Discussions and Feedback
+
+Join the [Alice in Cradle Discord](https://go.aliceincradle.com/discord) and visit the `#wiki-discussion` channel.
+
+# Related Content
+
+## Merchandise
+
+[**View Official Merchandise Details**](https://docs.nanamehacha.dev/zh-CN/aliceincradle/merch)
+
+## Emotes and Stickers
+
+- **Discord:** Available for purchase through the Discord channel.
+- **Line:** [Sticker Shop](https://store.line.me/stickershop/product/25649586)
+- **BiliBili:**
+  - **Subscription Emotes:** Available to subscribed users at the ¥6/month tier or higher through the official Bilibili account [@AliceInCradle官方](https://space.bilibili.com/3493078251866300).
+  - **Decorative Suit:** Available after purchasing specific Suits on Bilibili.
+    - [Alice In Cradle – 格拉提亚](https://www.bilibili.com/h5/mall/suit/detail?navhide=1&id=217831701)
