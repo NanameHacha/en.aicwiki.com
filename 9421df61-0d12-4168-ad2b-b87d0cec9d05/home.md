@@ -2,7 +2,7 @@
 title: English Wiki
 description: Alice in Cradle Wiki - Written by Alice in Cradle Community Editors
 published: true
-date: '2026-12-17T17:57:23.058Z'
+date: '2026-12-17T18:05:37.929Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-27T06:47:49.916Z'
@@ -30,7 +30,7 @@ For basic game controls, see the [Controls Guide](/home/control-guide).
 
 For information about the game save directory, see the [Save Data Guide](/home/saves-guide).
 
-For the complete edit and update history of this Wiki, see the [GitHub Repository](https://github.com/NanameHacha/cn.aicwiki.com).
+For the complete edit and update history of this Wiki, see the [GitHub Repository](https://github.com/NanameHacha/en.aicwiki.com).
 
 # Discussions and Feedback
 
