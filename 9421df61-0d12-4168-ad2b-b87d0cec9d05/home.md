@@ -2,7 +2,7 @@
 title: English Wiki
 description: Alice in Cradle Wiki - Written by Alice in Cradle Community Editors
 published: true
-date: '2026-12-20T02:26:49.508Z'
+date: '2026-12-20T02:27:40.340Z'
 tags:
   - index
 editor: markdown
@@ -19,7 +19,7 @@ dateCreated: '2026-11-27T06:47:49.916Z'
 
 > “ <ruby style="ruby-position:under;"><ruby style="ruby-position:over;">Pitiful is cute！<rt>かわいそうはかわいい！</rt></ruby><rt>KAWAISOU wa KAWAII！</rt></ruby>”<p style="text-align: right; font-weight: bold;">——<ruby>Hinayua<rt>ひなゆあ</rt></ruby></p>
 
-<img style="float: right;" src="/assets/hello.png"/>《<ruby style="color: #b47f4d; font-weight: bold;">Alice<rt>アリス</rt>&nbsp;in<rt>イン</rt>&nbsp;Cradle<rt>クレイドル</rt></ruby>》is a light Ryona-style Metroidvania game developed by <a href="https://twitter.com/hinayua_r18" target="_blank" style="color: #56bcf9;" lang="en"><ruby>Hinayua<rt>ひなゆあ</rt></ruby></a> and <a href="https://twitter.com/HashinoMizuha" target="_blank" style="color: #f6c5cb;" lang="en"><ruby>Hashino Mizuha<rt>橋野みずは</rt></ruby></a>. It is currently in development.
+<img style="float: right;" src="/assets/hello.avif"/>《<ruby style="color: #b47f4d; font-weight: bold;">Alice<rt>アリス</rt>&nbsp;in<rt>イン</rt>&nbsp;Cradle<rt>クレイドル</rt></ruby>》is a light Ryona-style Metroidvania game developed by <a href="https://twitter.com/hinayua_r18" target="_blank" style="color: #56bcf9;" lang="en"><ruby>Hinayua<rt>ひなゆあ</rt></ruby></a> and <a href="https://twitter.com/HashinoMizuha" target="_blank" style="color: #f6c5cb;" lang="en"><ruby>Hashino Mizuha<rt>橋野みずは</rt></ruby></a>. It is currently in development.
 
 The game periodically releases free demo versions on [ci-en](https://ci-en.dlsite.com/creator/12611), the [official website](https://aliceincradle.com), and the [Chinese official website](https://cn.aliceincradle.com). The latest demo version is currently <code id="aic_zip_verdis_global_windows">Loading</code>.
 
