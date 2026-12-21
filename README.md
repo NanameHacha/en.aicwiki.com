@@ -1,6 +1,6 @@
 # Contents of aicwiki.com
 
-![status](https://status.shiro.dev/api/badge/13/status?style=for-the-badge)
+The content of this repo was migrated from the old repo on Nov 18, 2026. To view previous commits, please refer to [NanameHacha/aicwiki.com](https://github.com/NanameHacha/aicwiki.com).
 
 Written by official & community members.
 
