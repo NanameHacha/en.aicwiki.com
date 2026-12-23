@@ -2,7 +2,7 @@
 title: English Wiki
 description: Alice in Cradle Wiki - Written by Alice in Cradle Community Editors
 published: true
-date: '2026-12-20T02:27:40.340Z'
+date: '2026-12-23T01:05:03.142Z'
 tags:
   - index
 editor: markdown
@@ -25,17 +25,18 @@ The game periodically releases free demo versions on [ci-en](https://ci-en.dlsit
 
 The official development team produces the Simplified Chinese, Japanese, and English versions of the game. Translations into other languages are submitted by fans and volunteers. Unless otherwise specified, all translated names of characters, events, items, magic, locations, and other terms in this Wiki follow the English version.
 
-For a quick overview of all the content on this Wiki, see the [Quick Reference](/nav).
+- [:mdi:navigation-variant: Quick Wiki Overview](/nav)
 
-For basic game controls, see the [Controls Guide](/home/control-guide).
+- [:mdi:gamepad: Basic Game Controls](/home/control-guide)
 
-For information about the game save directory, see the [Save Compatibility Guide](/home/saves-guide).
+- [:mdi:folder: Game Save Directory](/home/saves-guide)
 
-For the complete edit and update history of this Wiki, see the [GitHub Repository](https://github.com/NanameHacha/en.aicwiki.com).
+- [:mdi:history: Full Wiki Revision/Update History(:mdi:github: GitHub)](https://github.com/NanameHacha/en.aicwiki.com){target=_blank}
+{.links-list}
 
 # Discussions and Feedback
 
-Join the [Alice in Cradle Discord](https://go.aliceincradle.com/discord) and visit `# 📖wiki-discussion` to make suggestions.
+Join the [Alice in Cradle Discord](https://go.aliceincradle.com/discord){target=_blank} and visit `# 📖wiki-discussion` to make suggestions.
 
 For suggestions for the game, visit `# 🙏request`.
 
@@ -46,13 +47,14 @@ Afterwards, write a message in `# 🍦bug-report`
 
 ## Merchandise
 
-[**View Official Merchandise Details**](https://docs.nanamehacha.dev/en/aliceincradle/merch)
+- [:mdi:link: **View Official Merchandise**](https://docs.nanamehacha.dev/en/aliceincradle/merch){target=_blank}
+{.links-list}
 
 ## Emotes and Stickers
 
 - **Discord:** Available for use through the Alice in Cradle Official Discord Server.
 - **Line:** [Sticker Shop](https://store.line.me/stickershop/product/25649586)
-- **BiliBili:**
-  - **Subscription Emotes:** Available to subscribed users at the ¥6/month tier or higher through the official Bilibili account [@AliceInCradle官方](https://space.bilibili.com/3493078251866300).
-  - **Decorative Suit:** Available after purchasing specific Suits on Bilibili.
+- **bilibili:**
+  - **Subscription Emotes:** Available to subscribed users at the ¥6/month tier or higher through the official bilibili account [@AliceInCradle官方](https://space.bilibili.com/3493078251866300).
+  - **Decorative Suit:** Available after purchasing specific Suits on bilibili.
     - [Alice In Cradle – 格拉提亚](https://www.bilibili.com/h5/mall/suit/detail?navhide=1&id=217831701)
